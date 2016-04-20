@@ -22,7 +22,7 @@ After that you have to configure the bwapi.ini by selecting "BWAPI 4.1.2 Injecto
 
 `ai     = bwapi-data/AI/ExampleAIModule.dll`
 
-Now save the bwapi.ini start StarCraft using the Chaoslauncher. Go to Single Player, choose the Expansion, select an player ID or create one, go to Play Custom, choose a map, set the Game Type to Melee and hit Ok. If everything works accordingly, some messages like "Hello World!" should be posted on the screen.
+Now save the bwapi.ini start StarCraft using the Chaoslauncher. Go to Single Player, choose the Expansion, select a player ID or create one, go to Play Custom, choose a map, set the Game Type to Melee and hit Ok. If everything works accordingly, some messages like "Hello World!" should be posted on the screen.
 
 ![First execution of StarCraft](images/setupGuide/starcraftA.png)
 
@@ -58,9 +58,19 @@ After referencing the just downloaded binaries, [download and add this map](maps
 
 ##5. Injecting my AiClient
 
-Pretty much everything is setup to run the NetworkTrainingModule. You just now have to use the "Chaoslauncher - MultiInstance". It enables you to run multiple instances of StarCraft on the same time. The procedure for both instances now is to go to Multiplayer, selecting the Expansion, select the Local PC connection, hit ok, create a new character name (if it doesn't exist already), Create Game, select the earlier added map (Up One Level -> thesis), select the Game Type Use Map Settings and hit ok. The second instance is not supposed to create a game, it shall wait till the just hosted game  is popped up. So connect to the game and let the host commence the match.
+Pretty much everything is setup to run the NetworkTrainingModule. You just now have to use the "Chaoslauncher - MultiInstance". It enables you to run multiple instances of StarCraft on the same time. Now follow these steps:
 
-If everything worked perfectly, both marine armies should fight each other.
+* start two instances of StarCraft
+* on both instances: select Multiplayer and choose the Expansion
+* on both instances: select Local PC on Select Connection, hit ok
+* on both instances: Create or select a player name/id
+* on the hosting instance: click on Create Game and browse to the earlier pasted map
+* on the hosting instance: select "Use Map Settings" as game type and move on with Ok
+* on the client instance: wait inside the lobby until the just hosted match pops up
+* on the client instance: double click in order to join the match
+* on the hosting instance: Start the match by clicking on Ok as soon as the client connected
+
+If everything worked as supposed, both marine armies should fight each other.
 
 ##6. Automating the setup using bwapi.ini
 

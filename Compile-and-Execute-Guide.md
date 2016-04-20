@@ -12,7 +12,7 @@ Next, download the [BWAPI_412_Setup.exe](https://github.com/bwapi/bwapi/releases
 
 You may uncheck "Warn about missing adminprivilegues". I also recommend to execute the Chaoslauncher as admin.
 
-##3. Try out the ExampleAiModule.dll (Optional)
+##3. Try out the ExampleAiModule.dll
 
 Download the build [ExampleAIModule.dll](bin/ExampleAIModule.dll) and paste it in the directory \Starcraft\bwapi-data\AI\ (if it doesn't exist). After that check "BWAPI 4.1.2 Injector [Release]" inside the Chaoslauncher "Plugins" tab. You may also check W-MODE 1.02, which will execute StarCraft in window mode.
 

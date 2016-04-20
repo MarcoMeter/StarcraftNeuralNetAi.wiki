@@ -54,7 +54,13 @@ Referencing a second dll (seperated by comma) comes in handy for working with se
 </configuration>
 `
 
-After referencing the just downloaded binaries, [download and add this map](maps/blank10Mvs10M.scm) to your maps folder. This is basically a blank map for two players owning 10 marines each. The only condition is to defeat the opponent's marines.
+After referencing the just downloaded binaries, [download and add this map](maps/blank10Mvs10M.scm) to the folder \maps\thesis\. This is basically a blank map for two players owning 10 marines each. The only condition is to defeat the opponent's marines.
 
 ##5. Injecting my AiClient
+
+Pretty much everything is setup to run the NetworkTrainingModule. You just now have to use the "Chaoslauncher - MultiInstance". It enables you to run multiple instances of StarCraft on the same time. The procedure for both instances now is to go to Multiplayer, selecting the Expansion, select the Local PC connection, hit ok, create a new character name (if it doesn't exist already), Create Game, select the earlier added map (Up One Level -> thesis), select the Game Type Use Map Settings and hit ok. The second instance is not supposed to create a game, it shall wait till the just hosted game  is popped up. So connect to the game and let the host commence the match.
+
+If everything worked perfectly, both marine armies should fight each other.
+
+##6. Automating the setup using bwapi.ini
 

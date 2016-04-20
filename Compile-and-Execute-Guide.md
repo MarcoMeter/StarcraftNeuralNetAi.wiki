@@ -28,10 +28,33 @@ Now save the bwapi.ini start StarCraft using the Chaoslauncher. Go to Single Pla
 
 This ExampleAIModule is a project inside the BWAPI solution located inside the [repository of BWAPI](https://github.com/bwapi/bwapi/tree/v4.1.2).
 
-##4. Inject my AiClient
+##4. Preparing my AiClient
 
 Now you'll need to retrieved these files:
 
+* [Broodwar.dll](bin/Broodwar.dll)
+* [BroodwarLoader.dll](bin/BroodwarLoader.dll)
+* [BroodwarLoader.dll.config](bin/BroodwarLoader.dll.config)
+* [encog-core-cs.dll](bin/encog-core-cs.dll)
+* [NetworkTrainingModule.dll](bin/NetworkTrainingModule.dll)
 
+Place all these binaries inside the new directory \Starcraft\bwapi-data\AI\cs . Next, reference the BroodwarLoader.dll as ai inside the bwapi.ini
 
+`ai     = bwapi-data/AI/cs/BroodwarLoader.dll, bwapi-data/AI/cs/BroodwarLoader.dll`
+
+Referencing a second dll (seperated by comma) comes in handy for working with several instances of StarCraft later on. The BroodwarLoader.dll.config is supposed to reference to the Assembly (NetworkTrainingModule.dll) and to the Module class, which derives from AiBase (NetworkTraining.TrainingModule). The convetion of the value goes by namespace.className.
+
+`<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+	<appSettings>
+		<add key="Path" value="" />
+		<add key="Assembly" value="NetworkTrainingModule.dll" />
+		<add key="Module" value="NetworkTraining.TrainingModule" />
+	</appSettings>
+</configuration>
+`
+
+After referencing the just downloaded binaries, [download and add this map](maps/blank10Mvs10M.scm) to your maps folder. This is basically a blank map for two players owning 10 marines each. The only condition is to defeat the opponent's marines.
+
+##5. Injecting my AiClient
 

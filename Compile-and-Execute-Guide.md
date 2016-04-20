@@ -1,4 +1,4 @@
-This guide explains in more detail how StarCraft, BWAPI and my AiClient are being setup, compiled and executed.
+This guide explains in more detail how StarCraft, the BWAPI and my AiClient are being setup, compiled and executed.
 
 ##1. Install StarCraft: BroodWar
 
@@ -12,6 +12,26 @@ Next, download the [BWAPI_412_Setup.exe](https://github.com/bwapi/bwapi/releases
 
 You may uncheck "Warn about missing adminprivilegues". I also recommend to execute the Chaoslauncher as admin.
 
-##3. Try out the ExampleAiModule.dll
+##3. Try out the ExampleAiModule.dll (Optional)
+
+Download the compiled [ExampleAIModule.dll](bin/ExampleAIModule.dll) and paste it in the directory \Starcraft\bwapi-data\AI\ (if it doesn't exist). After that check "BWAPI 4.1.2 Injector [Release]" inside the Chaoslauncher "Plugins" tab. You may also check W-MODE 1.02, which will execute StarCraft in window mode.
+
+![Chaoslauncher config](images/setupGuide/chaoslauncherA.png)
+
+After that you have to configure the bwapi.ini by selecting "BWAPI 4.1.2 Injector [Release]" and clicking on the "Config" button. The very first paragraph deals with referencing the AiModule binary. So make sure that the ExmapleAIModule.dll is referenced like this:
+
+`ai     = bwapi-data/AI/ExampleAIModule.dll`
+
+Now save the bwapi.ini start StarCraft using the Chaoslauncher. Go to Single Player, choose the Expansion, select an player ID or create one, go to Play Custom, choose a map, set the Game Type to Melee and hit Ok. If everything works accordingly, some messages like "Hello World!" should be posted on the screen.
+
+![First execution of StarCraft](images/setupGuide/starcraftA.png)
+
+This ExampleAIModule is a project inside the BWAPI solution located inside the [repository of BWAPI](https://github.com/bwapi/bwapi/tree/v4.1.2).
+
+##4. Inject my AiClient
+
+Now you'll need to retrieved these files:
+
+
 
 

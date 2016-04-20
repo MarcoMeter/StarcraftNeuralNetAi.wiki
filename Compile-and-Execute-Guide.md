@@ -9,3 +9,9 @@ At first StarCraft and its Expansion BroodWar needs to be installed. It doesn't 
 Next, download the [BWAPI_412_Setup.exe](https://github.com/bwapi/bwapi/releases/tag/v4.1.2) and run the setup procedure. Afterwards execute the \BWAPI\ChaoslauncherChaoslauncher.exe and check if the path to the StarCraft directory is set.
 
 ![Chaoslauncher Settings](images/setupGuide/chaoslauncherB.png)
+
+You may uncheck "Warn about missing adminprivilegues". I also recommend to execute the Chaoslauncher as admin.
+
+##3. Try out the ExampleAiModule.dll
+
+

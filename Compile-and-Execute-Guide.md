@@ -76,7 +76,7 @@ If everything worked as supposed, both marine armies should fight each other.
 
 Navigating through all the menus, especially on multiple instances, can be quiet tedious. Using this bwapi.ini will automate the whole matter for matches being played over and over again:
 
-[config/bwapi.ini](bwapi.ini)
+[bwapi.ini](config/bwapi.ini)
 
 Note that this line requires the player name, who is going to host the match;
 

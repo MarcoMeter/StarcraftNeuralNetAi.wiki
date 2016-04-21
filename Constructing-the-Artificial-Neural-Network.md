@@ -1,6 +1,7 @@
 This page describes how to construct an Artificial Neural Network using the [Machine Learning Framework Encog](http://www.heatonresearch.com/encog/)
 
 [Encog C# API References](http://heatonresearch-site.s3-website-us-east-1.amazonaws.com/xmldoc/encog-3.3/index.html)
+
 [Encog C# User Guide](https://s3.amazonaws.com/heatonresearch-books/free/Encog3CS-User.pdf)
 
 ## Network Structure

@@ -44,7 +44,8 @@ Place all these binaries inside the new directory \Starcraft\bwapi-data\AI\cs\ .
 
 Referencing a second dll (seperated by comma) comes in handy for working with several instances of StarCraft later on (instance one chooses the first dll and the second one goes for the second entry). The BroodwarLoader.dll.config is supposed to reference to the Assembly (NetworkTrainingModule.dll) and to the Module class, which derives from AiBase (NetworkTraining.TrainingModule). The convention of the value goes by namespace.className.
 
-`<?xml version="1.0" encoding="utf-8" ?>
+```
+<?xml version="1.0" encoding="utf-8" ?>
 <configuration>
 	<appSettings>
 		<add key="Path" value="" />
@@ -52,7 +53,7 @@ Referencing a second dll (seperated by comma) comes in handy for working with se
 		<add key="Module" value="NetworkTraining.TrainingModule" />
 	</appSettings>
 </configuration>
-`
+```
 
 After referencing the just downloaded binaries, [download and add this map](maps/blank10Mvs10M.scm) to the folder \maps\thesis\. This is basically a blank map for two players owning 10 marines each. The only condition is to defeat the opponent's marines.
 

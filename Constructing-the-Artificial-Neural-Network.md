@@ -10,7 +10,9 @@ Several imports need to be done:
 
 `
 using Encog.Engine.Network.Activation;
+
 using Encog.Neural.Networks;
+
 using Encog.Neural.Networks.Layers;
 `
 
@@ -18,15 +20,25 @@ After that, a BasicNetwork can be instantiated and configured:
 
 `
 BasicNetwork network = new BasicNetwork();
+
 // Add the Input layer, which doesn't need an activation function, but provides bias weights and a certain amount of perceptrons
+
 network.AddLayer(new BasicLayer(null, true, 9));
+
 // Add the Hidden Layer, which makes use of some activation function with a specific amount of perceptrons holding a bias weight
+
 network.AddLayer(new BasicLayer(new ActivationSigmoid(), true, 32));
+
 // Add the Output Layer, which perceptrons use an activation function without using bias weights
+
 network.AddLayer(new BasicLayer(new ActivationSigmoid(), false, 8));
+
 // Build the synapse and layer structure of the ANN using FinalizeStructure()
+
 network.Structure.FinalizeStructure();
+
 // Calling Reset() will initialize random weights on each synapse
+
 network.Reset();
 `
 

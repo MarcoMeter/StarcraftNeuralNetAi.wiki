@@ -80,12 +80,13 @@ Navigating through all the menus, especially on multiple instances, can be quiet
 
 Note that this line requires the player name, who is going to host the match;
 
-`; game = name of the game to join
+```
+; game = name of the game to join
 ;	i.e., game = BWAPI
 ;	will join the game called "BWAPI"
 ;	If the game does not exist and the "map" entry is not blank, then the game will be created instead
 ;	If this entry is blank, then it will follow the rules of the "map" entry
-game = Marco`
+game = Marco```
 
 ##7. Compiling my AiClient
 

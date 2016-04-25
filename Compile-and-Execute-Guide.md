@@ -92,4 +92,4 @@ game = Marco
 
 ##7. Compiling my AiClient
 
-TODO
+I make my builds using Visual Studio 2015 and target the x86 architecture as platform. It's just pretty much about opening the StarcraftNeuralNetAi.sln and build the TrainingModule project.

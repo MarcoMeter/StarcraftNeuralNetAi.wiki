@@ -42,7 +42,7 @@ Place all these binaries inside the new directory \Starcraft\bwapi-data\AI\cs\ .
 
 `ai     = bwapi-data/AI/cs/BroodwarLoader.dll, bwapi-data/AI/cs/BroodwarLoader.dll`
 
-Referencing a second dll (seperated by comma) comes in handy for working with several instances of StarCraft later on (instance one chooses the first dll and the second one goes for the second entry). The BroodwarLoader.dll.config is supposed to reference to the Assembly (NetworkTrainingModule.dll) and to the Module class, which derives from AiBase (NetworkTraining.TrainingModule). The convention of the value goes by namespace.className.
+Referencing a second dll (seperated by comma) comes in handy for working with several instances of StarCraft later on (instance one chooses the first dll and the second one goes for the second entry). The BroodwarLoader.dll.config is supposed to reference to the Assembly (NetworkTrainingModule.dll) and to the Module class, which derives from AiBase (NeuralNetTraining.TrainingModule). The convention of the value goes by namespace.className.
 
 ```
 <?xml version="1.0" encoding="utf-8" ?>
@@ -50,7 +50,7 @@ Referencing a second dll (seperated by comma) comes in handy for working with se
 	<appSettings>
 		<add key="Path" value="" />
 		<add key="Assembly" value="NetworkTrainingModule.dll" />
-		<add key="Module" value="NetworkTraining.TrainingModule" />
+		<add key="Module" value="NeuralNetTraining.TrainingModule" />
 	</appSettings>
 </configuration>
 ```

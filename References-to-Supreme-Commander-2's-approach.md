@@ -6,3 +6,6 @@ Rabin, Steven (Ed.): **Game AI Pro: Collected Wisdom of Game AI Professionals**.
 
 There is also an additional blog post with comments by Robbins:
 [Blog](http://soriandev.blogspot.de/2010/10/neural-nets-in-more-detail.html)
+
+Alex J. Champanard from aigamedev.com did an interview with Mike Robbins back in 2010.
+[AiGameDev.net](http://aigamedev.com/premium/interview/supreme-commander-copy/)

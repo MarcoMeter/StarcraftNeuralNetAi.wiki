@@ -2,7 +2,7 @@ So far the biggest challenge is to gather appropriate training examples. Obvious
 
 # General Approach
 
-These inputs and outputs are implemented:
+These are the implemented inputs:
 
 * Hit points of the individual unit
 * Hit points of all friendly units
@@ -11,6 +11,7 @@ These inputs and outputs are implemented:
 * Number of enemy units
 * Hit points of all enemy units
 
+These are the implemented outputs:
 
 * Attack weakest (dynamic duration based on attack animation)
 * Attack closest (dynamic duration based on attack animation)

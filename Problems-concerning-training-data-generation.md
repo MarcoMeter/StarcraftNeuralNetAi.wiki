@@ -11,6 +11,7 @@ These inputs and outputs are implemented:
 * Number of enemy units
 * Hit points of all enemy units
 
+
 * Attack weakest (dynamic duration based on attack animation)
 * Attack closest (dynamic duration based on attack animation)
 * Run Away (duration: 7 frames)
